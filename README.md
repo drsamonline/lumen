@@ -1,5 +1,11 @@
 # Lumen
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="lumen — Lumen — a fast, fully offline photo library in the spirit of Google Picasa. Windows, Linux and Android from one Flutter codebase." width="100%">
+</p>
+<!-- visual:end -->
+
 [![tests](docs/assets/badge-tests.svg)](https://github.com/drsamonline/lumen/actions/workflows/test.yml)
 [![licence](docs/assets/badge-licence.svg)](LICENSE)
 [![offline](docs/assets/badge-offline.svg)](#offline-enforced)
