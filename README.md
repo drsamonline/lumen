@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="lumen — Lumen — a fast, fully offline photo library in the spirit of Google Picasa. Windows, Linux and Android from one Flutter codebase." width="100%">
+  <img src="assets/readme/card.svg" alt="lumen: Lumen - a fast, fully offline photo library in the spirit of Google Picasa. Windows, Linux and Android from one Flutter codebase." width="100%">
 </p>
 <!-- visual:end -->
 
